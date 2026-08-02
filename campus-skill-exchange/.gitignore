@@ -1,0 +1,25 @@
+# --- Backend (Java / Maven) ---
+backend/target/
+*.class
+*.log
+backend/certificates/
+
+# --- Frontend (Node / Vite) ---
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# --- Env / secrets ---
+.env
+**/.env
+application-local.yml
+application-secrets.yml
+
+# --- IDE ---
+.idea/
+*.iml
+.vscode/
+
+# --- OS ---
+.DS_Store
+Thumbs.db

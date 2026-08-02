@@ -1,0 +1,19 @@
+package com.skillexchange.backend.entity.enums;
+
+public enum AuditAction {
+    USER_REGISTERED,
+    USER_LOGIN,
+    USER_LOGOUT,
+    USER_SUSPENDED,
+    USER_ACTIVATED,
+    PROFILE_UPDATED,
+    SKILL_ADDED,
+    SKILL_REMOVED,
+    REQUEST_CREATED,
+    REQUEST_UPDATED,
+    SESSION_CREATED,
+    SESSION_UPDATED,
+    RATING_SUBMITTED,
+    CERTIFICATE_GENERATED,
+    ADMIN_ACTION
+}

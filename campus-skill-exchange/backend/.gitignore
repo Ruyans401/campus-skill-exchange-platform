@@ -1,0 +1,8 @@
+target/
+*.class
+*.log
+.env
+certificates/
+.idea/
+*.iml
+.DS_Store
